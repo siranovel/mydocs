@@ -41,6 +41,7 @@ mydocs
 |[num4simdifferent](num4simdifferent)  |数値計算による連立常微分方程式の解析的な解法                         |
 |[num4partialdifferent](num4partidifferent)     |数値計算による偏微分方程式の解析的な解法                    |
 |[num4mechaequation](num4phyequation/num4mechaequation) |数値計算によるニュートン力学の微分形式の解析的な解法 |
+|[num4primchk](num4primchk)            |数値計算による素数を判定する                                        |
 
 * 確率及び統計(ruby -> java呼び出し:ruby rake-compiler使用)
 
