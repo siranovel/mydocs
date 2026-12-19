@@ -16,9 +16,11 @@ num4primchk
 1. 制限事項
 
 1. 詳細機能
-    * [試し割り法](trial_divi.md)
-    * [Wheel factorization](trial_wheel.md)
-    * [フェルマーテスト](trial_fermat.md)
-    * [ミラーラビン素数判定](trial_mr.md)
+    * 決定的素数判定法
+      - [試し割り法](trial_divi.md)
+      - [Wheel factorization](trial_wheel.md)
+    * 確率的素数判定法
+      - [フェルマーテスト](trial_fermat.md)
+      - [ミラーラビン素数判定](trial_mr.md)
 
 
